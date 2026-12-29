@@ -43,7 +43,7 @@ I also manage an Instagram page focused on creative video editing and digital co
 
 - **Email:** [kashaf2105@gmail.com](mailto:kashaf2105@gmail.com)
 - **GitHub:** [shaikh-kashaf](https://github.com/shaikh-kashaf)
-- **Portfolio:** [Visit My Portfolio](https://mohdkashaf380-sudo.github.io/kashaf-portfolio/)
+- **Portfolio:** [Visit My Portfolio](https://shaikh-kashaf.github.io/kashaf-portfolio/)
 - **Phone:** [+91 9930357369](tel:+919930357369)
 - **Instagram:** [@penguin_editing](https://www.instagram.com/penguin_editing/)
 
