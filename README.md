@@ -26,16 +26,18 @@ Creative and passionate MERN Stack Developer with knowledge of HTML, CSS, JavaSc
 
 ---
 
-
 ## Content Creation
 
-# 40K+ Followers
-
-**[@penguin_editing](https://www.instagram.com/penguin_editing/)**
+### Instagram Creator | 40K+ Followers
 
 I also manage an Instagram page focused on creative video editing and digital content.
 
+[![Instagram](https://img.shields.io/badge/Instagram-@penguin__editing-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/penguin_editing/)
+
+**40K+ Followers** | Content Creation | Video Editing
+
 ---
+
 
 ## Contact
 
