@@ -26,22 +26,23 @@ Creative and passionate MERN Stack Developer with knowledge of HTML, CSS, JavaSc
 
 ---
 
+
 ## Content Creation
 
-Apart from web development, I also manage an Instagram page called [@penguin_editing](https://www.instagram.com/penguin_editing/).
+# 40K+ Followers
 
-The page has grown to a community of **40K+ followers**, where I share creative editing content and engage with an audience.
+**[@penguin_editing](https://www.instagram.com/penguin_editing/)**
 
----
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaikh-kashaf&show_icons=true&hide_border=true&theme=default)
+I also manage an Instagram page focused on creative video editing and digital content.
 
 ---
 
 ## Contact
 
+- **Email:** [kashaf2105@gmail.com](mailto:kashaf2105@gmail.com)
 - **GitHub:** [shaikh-kashaf](https://github.com/shaikh-kashaf)
+- **Portfolio:** [Visit My Portfolio](https://mohdkashaf380-sudo.github.io/kashaf-portfolio/)
+- **Phone:** [+91 9930357369](tel:+919930357369)
 - **Instagram:** [@penguin_editing](https://www.instagram.com/penguin_editing/)
+
 
